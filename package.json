@@ -1,0 +1,60 @@
+{
+  "name": "dsh-auto-shutdown",
+  "version": "0.1.0",
+  "description": "Shut the machine down when a conversation task ends: a visible switch under the composer lets you choose, before you send, whether this turn should power off the computer.",
+  "license": "MIT",
+  "author": "Lipeinh (https://github.com/Lipeinh)",
+  "type": "module",
+  "homepage": "https://github.com/Lipeinh/dsh-auto-shutdown#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lipeinh/dsh-auto-shutdown.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lipeinh/dsh-auto-shutdown/issues"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./icon.svg",
+  "scripts": {
+    "test": "node test/host-logic.test.mjs"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "test",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "shutdown",
+    "power",
+    "turn"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

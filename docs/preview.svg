@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190" role="img" aria-label="The shutdown switch under the composer: off, on, and counting down">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/>
+      <stop offset="1" stop-color="#eef2f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="190" rx="14" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="719" height="189" rx="14" fill="none" stroke="#d7e0ec"/>
+
+  <!-- Composer card -->
+  <rect x="48" y="22" width="624" height="66" rx="14" fill="#ffffff" stroke="#d7e0ec"/>
+  <rect x="68" y="42" width="250" height="9" rx="4.5" fill="#c9d3e2"/>
+  <rect x="68" y="58" width="170" height="9" rx="4.5" fill="#dde5f0"/>
+  <rect x="598" y="36" width="52" height="26" rx="13" fill="#2f6db5"/>
+  <rect x="610" y="46" width="28" height="6" rx="3" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Off pill -->
+  <g transform="translate(48,116)">
+    <rect width="168" height="30" rx="15" fill="#ffffff" stroke="#d7e0ec"/>
+    <circle cx="18" cy="15" r="4" fill="#a9b5c6"/>
+    <text x="32" y="20" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#5c6b80">关机 / Shutdown</text>
+  </g>
+
+  <!-- Armed pill -->
+  <g transform="translate(232,116)">
+    <rect width="212" height="30" rx="15" fill="#eaf1fb" stroke="#2f6db5"/>
+    <circle cx="18" cy="15" r="4" fill="#2f6db5"/>
+    <text x="32" y="20" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#22324a">本轮后关机 / Off after turn</text>
+  </g>
+
+  <!-- Counting down pill -->
+  <g transform="translate(460,116)">
+    <rect width="212" height="30" rx="15" fill="#fff6e8" stroke="#d68a1e"/>
+    <circle cx="18" cy="15" r="4" fill="#d68a1e"/>
+    <text x="32" y="20" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#22324a">关机倒计时 / Countdown</text>
+    <text x="184" y="20" font-family="Consolas, Segoe UI, monospace" font-size="13" fill="#b06f0a">42s</text>
+  </g>
+
+  <!-- Flow labels -->
+  <text x="48" y="176" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8494a8">
+    发送前选择  →  回合结束 turn/end  →  倒计时关机 / 可取消
+  </text>
+  <text x="672" y="176" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="12" fill="#8494a8">dsh-auto-shutdown</text>
+</svg>

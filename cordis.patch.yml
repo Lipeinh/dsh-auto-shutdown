@@ -1,0 +1,27 @@
+# dsh-auto-shutdown —— 对话任务结束时自动关机。
+#
+# 只有一行：本 bundle 自己的 loader 行。`id` 是行标识，profile 的 cordis.patch.yml
+# 可以用它定向覆盖 config 或 `disabled: true` 停用。
+#
+# 注意 `config` 是**整体替换**而非深合并：覆盖时把想保留的字段一并写全。
+#
+# 发布命令：Windows 用 `shutdown /s /t <秒> /c <说明>`（带缓冲，可用 `shutdown /a`
+# 撤销）；可通过下面的 `command` 换成任何命令模板，`{seconds}` 会被替换成缓冲秒数。
+- insert:
+    - id: auto-shutdown
+      name: 'dsh-auto-shutdown'
+      config:
+        # 允许执行关机命令（false = 只倒计时、不真关机，方便先试用）。
+        enabled: true
+        # 关机命令模板；{seconds} 为缓冲秒数。
+        command: 'shutdown /s /t {seconds} /c "DSH 对话任务已完成，即将关机"'
+        # 撤销命令模板。
+        cancelCommand: 'shutdown /a'
+        # 回合结束后等待的缓冲秒数（可在开关面板里临时调整）。
+        delaySeconds: 60
+        # 哪些回合结局触发关机：completed / aborted / error / blocked / max-tokens。
+        on: ['completed']
+        # 仅当这里是该会话的最后一个待处理回合时才关机（排队中的消息会继续跑完）。
+        requireIdle: true
+        # 插件重启后保留开关状态（按会话 id 存在 DSH 数据目录）。
+        remember: true

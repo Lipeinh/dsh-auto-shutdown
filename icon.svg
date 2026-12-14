@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- A power ring with a countdown arc: the machine goes down after the task. -->
+  <g fill="none" stroke="#2f6db5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 5.5v10" opacity="0.9"/>
+    <path d="M11.6 9.2a9.4 9.4 0 1 0 12.8 0" opacity="0.75"/>
+  </g>
+  <!-- Countdown marks on the ring. -->
+  <g fill="none" stroke="#2f6db5" stroke-width="1.8" stroke-linecap="round" opacity="0.55">
+    <path d="M27.2 12.2l1.9-1.7"/>
+    <path d="M29.6 18h2.4"/>
+    <path d="M27.2 24l1.9 1.7"/>
+  </g>
+  <!-- A small clock face inside the ring: the buffer before shutdown. -->
+  <g fill="none" stroke="#2f6db5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <circle cx="18" cy="22.5" r="5.1"/>
+    <path d="M18 19.6v2.9l2 1.5"/>
+  </g>
+</svg>

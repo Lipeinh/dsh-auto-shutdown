@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Shut down after a turn",
+    "description": "A shutdown switch sits under the composer: turn it on before sending and the machine shuts down once this turn ends. The choice is remembered per session, the delay is adjustable, and the countdown can be cancelled at any time. Queued messages finish first.",
+    "detail": "docs/DETAIL.md"
+  }
+}
